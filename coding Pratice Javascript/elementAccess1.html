@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+</head>
+
+<body>
+    <!-- <div class="row">
+        <div class="col-3">
+         <span id="spanmsg"></span>
+        </div>
+    </div>
+    <script>
+        debugger;
+       document.getElementById("spanmsg").innerText = "Hello pratiksha , Javascript is first time learn";
+        let display =document.getElementById("spanmsg").innerText;
+     alert(display);
+    </script> -->
+    <!-- <script>
+        function Displayname(){
+            debugger
+            let sportname = document.getElementById("Sports");
+            let showname = document.getElementById("select").innerText = sportname ;
+            console.log(showname);
+            alert(showname);
+        }
+    </script>
+    <div class="row">
+        <div class="col-3">
+            <select name="" id="Sports" onchange="Displayname()">
+                <option value="">Circket</option>
+                <option value="">Kho-Kho</option>
+                <option value="">Kabbadi</option>
+                <option value="">BasketBall</option>
+                <option value="">Tennis</option>
+            </select>
+        </div>
+        <div class="col-3">
+            <input type="text" id="select">
+        </div>
+        <div class="col-3">
+            <button class="btn btn-primary" onclick = "DisplayShow()">Display</button>
+        </div>
+    </div> -->
+    <!DOCTYPE html>
+<html>
+<head>
+  <title>Dropdown and Textbox</title>
+</head>
+<body>
+  <div>
+    <label for="sports">Select a Sport:</label>
+    <select id="sportsDropdown" class="inputCommon">
+      <option value="Cricket" >Cricket</option>
+      <option value="Football">Football</option>
+      <option value="Tennis">Tennis</option>
+    </select>
+  </div>
+
+  <div>
+    <label for="player">Enter Player Name:</label>
+    <input type="text" id="playerTextbox" class="inputCommon" value="Pratiksha">
+  </div>
+
+  <button onclick="displayValues()" class="btn btn-primary">Show Values</button>
+
+  <script>
+    function displayValues() {
+      let dropdownValue = document.getElementById("sportsDropdown").value;
+      let textboxValue = document.getElementById("playerTextbox").value;
+
+      console.log("Selected Sport:", dropdownValue);
+      alert("Player Name: " + textboxValue);
+    }
+  </script>
+</body>
+</html>
+
+
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="row">
+        <div class="col-3">
+            <select name="" id="Friut" onchange="SelectValue()" >
+                <option value="Mango">Mango</option>
+                <option value="Apple">Apple</option>
+                <option value="Banana">Banana</option>
+                <option value="Graphs">Graphs</option>
+                
+            </select>
+        </div>
+
+    </div>
+    <script>
+        function SelectValue(){
+            debugger;
+            let friutss = document.getElementById("Friut").value;
+            console.log("Selected Friut name : "+ friutss);
+        }
+       
+    </script>
+</body>
+</html>

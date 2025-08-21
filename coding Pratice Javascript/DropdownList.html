@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="row">
+        <div class="col-3">
+            <select name="" id="Selectother" onchange="Display()">
+             <option>OBC</option>
+            <option>NT</option>
+            <option>OPEN</option>
+            <option >OTHER</option>
+            </select>
+        </div>
+        <div class="col-3">
+            <input type="text" id="Open" placeholder="Select Other OPtion" style="display: none;">
+        </div>
+    
+    </div>
+     <script>
+        function Display(){
+        let Cast = document.getElementById("Selectother").value;
+        let Input = document.getElementById("Open");
+        if(Cast==="OTHER"){
+           Input.style.display =" Block" ;
+        }
+        else{
+            Input.style.display = "none"
+        }
+        }
+      
+    </script>
+    
+   
+</body>
+</html>

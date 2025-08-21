@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <div class="row">
+        <div class="col">
+            <input type="text" id="Print" onkeydown="Alermsg()" placeholder="Enter name">
+        </div>
+    </div> -->
+    <!-- <script>
+        function Alermsg(){
+            debugger;
+            let msg = "You Have Pressed a Key Inside text" ;
+            alert(msg);
+        }
+    </script> -->
+    <script>
+        function SelectFruit(){
+            debugger;
+            let Fruit = document.getElementById("txt1").value ;
+            let name = document.getElementById("Fname").innerText = Fruit;
+            console.log(name);
+
+        }
+    </script>
+    <div class="row">
+        <div class="col-3">
+            <select name="" id="txt1" onchange="SelectFruit()">
+                <option value="Mango">Mango</option>
+                <option value="Apple">Apple</option>
+                <option value="Banana">Banana</option>
+                <option value="Graphs">Graphs</option>
+            </select>
+        </div>
+        <div class="col-3">
+            <p>Select Your Fruit Name : <strong id="Fname" ></strong></p>
+        </div>
+    </div>
+</body>
+</html>

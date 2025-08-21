@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // function Firstlettercapital(message) {
+        //     const newmsg = message.split(" ");
+        //     let newmessage = " ";
+        //     debugger
+        //     newmsg.forEach(word => {
+        //         //  const word1array = word.toUpperCase();
+        //         const worda1rray = word.charAt(0).toUpperCase();
+        //         debugger;
+        //         const remaningchar = word.slice(1);
+        //         const fullword = worda1rray + remaningchar;
+        //         newmessage = newmessage + ' ' + fullword;
+
+        //     })
+        //     const newword = newmessage.trim();
+        //     return newmessage;
+        //     console.log(newword);
+
+        // }
+
+        // Firstlettercapital("hello first program in javascript");
+
+
+        function getDataType(value){
+            let dataType = typeof(value);
+             let num  = value instanceof Number 
+             return dataType;
+        }
+        console.log(getDataType("chetan"));
+        console.log(getDataType(345));
+        let currentDate = new Date();
+        console.log(getDataType(currentDate))
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="row">
+    <div class="col-3">
+        <select id="category" onchange="toggleTextbox(this.value)">
+            <option value="OBC">OBC</option>
+            <option value="NT">NT</option>
+            <option value="OPEN">OPEN</option>
+            <option value="OTHER">OTHER</option>
+        </select>
+    </div>
+
+    <div class="col-3">
+        <input type="text" id="otherCaste" placeholder="Enter your caste" style="display: none;">
+    </div>
+</div>
+
+<script>
+    function toggleTextbox(selectedValue) {
+        const inputBox = document.getElementById("otherCaste");
+
+        if (selectedValue === "OTHER") {
+            inputBox.style.display = "block";
+        } else {
+            inputBox.style.display = "none";
+            inputBox.value = ""; // clear old value
+        }
+    }
+</script>
+
+</body>
+</html>

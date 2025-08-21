@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="row">
+        <div class="col-3">
+            <h3>Onmouseenter </h3>
+            <p id="Mouse" onmouseover="Changecolor()" onmouseout="Originalcolor()">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Hello Pratiksha
+            </p>
+        </div>
+    </div>
+    <script>
+        function Changecolor(){
+            document.getElementById("Mouse").style.color = "Red";
+        }
+        function Originalcolor(){
+            document.getElementById("Mouse").style.color = "Black" ;
+        }
+    </script>
+</body>
+</html>

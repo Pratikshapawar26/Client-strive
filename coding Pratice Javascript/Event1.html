@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+</head>
+
+<body>
+    <div class="row">
+        <div class="col-3">
+            <input type="text" id="Number1" placeholder="num1" onchange ="Addition()">
+        </div>
+        <div class="col-3">
+            <input type="text" id="Number2" placeholder="num2" onchange ="Addition()">
+        </div>
+        <div class="col-3">
+            <input type="text" id="Ans" placeholder="Result">
+        </div>
+    </div>
+    <!-- <div class="row">
+        <div class="col-3">
+            <button class="btn btn-danger" onchange="Addition()">AddShow</button>
+        </div>
+    </div> -->
+    <script>
+        function Addition() {
+           
+            let n1 = document.getElementById("Number1").value;
+            let n2 = document.getElementById("Number2").value;
+            debugger
+            if (n1 === "" || n2 === "") {
+                alert("Display not empty number")
+            }
+            
+                let no1 = parseInt(n1);
+                let no2 = Number(n2);
+                let display = no1 + no2;
+                let Result = document.getElementById("Ans").value = display;
+            }
+
+
+        
+    </script>
+
+</body> 
+
+</html>

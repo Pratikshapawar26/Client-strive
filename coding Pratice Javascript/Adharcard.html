@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+ <style>
+    .success{
+        color: green;
+        font-weight: bold;
+    }
+    .error{
+        color: red;
+        font-weight: bold;
+    }
+ </style>
+</head>
+
+<body>
+    <script>
+        function Display() {
+            // let x = document.getElementById("Txt1").value;
+            // let text ;
+            // debugger
+           
+            // if(isNaN(x) || x < 1||x>10){
+            //     text = "Input Not Valid"
+
+            // }
+            // else{
+            //     text = "ok"
+            // }
+            // document.getElementById("txt2").innerHTML = text ; 
+             
+            const adhar = document.getElementById("Txt1").value ;
+            const status = document.getElementById("txt2");
+            debugger
+            // if(adhar == " "){
+            //     status.textContent = "Provide Input ";
+            //     status.className = "error" ;
+            //     return 
+
+            // }
+            const isValid = /^\d{12}$/.test(adhar);
+            if(isValid){
+            
+                status.textContent = " Adhar Verified";
+                status.className = "success";
+            }
+            else{
+                status.textContent = "Please Provide Correct Adhar Card No";
+                status.className = "error"
+            }
+        }
+    </script>
+    <div class="row">
+        <div class="col-3">
+            <label for="">Adhar Card No</label>
+        </div>
+        <div class="col-3">
+            <input type="text"  class="form-control" placeholder="Enter AdharCard No" id="Txt1" >
+        </div>
+        <div class="col-3">
+            <p id="txt2" ></p>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-3">
+            <button class="btn btn-danger" onclick="Display()" >Click </button>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

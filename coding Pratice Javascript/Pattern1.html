@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html>
+<head>
+    <title>Hollow Triangle</title>
+</head>
+<body>
+    <h3>Hollow Triangle Pattern</h3>
+    <pre id="hollowTriangle"></pre>
+
+    <script>
+        let n = 4;
+        let pattern = "";
+
+        for (let i = 1; i <= n; i++) {
+            for (let j = 1; j <= i; j++) {
+                // पहिली किंवा शेवटची ओळ असेल तर फक्त *
+                if (i === n || j === 1 || j === i) {
+                    pattern += "*";
+                } else {
+                    pattern += " ";
+                }
+            }
+            pattern += "\n";
+        }
+
+        document.getElementById("hollowTriangle").innerText = pattern;
+    </script>
+</body>
+</html>
+
+</body>
+</html>
+
